@@ -20,7 +20,7 @@ Engineer specializing in high-stakes enterprise systems across **FinTech**, **Ma
 ---
 
 ### Technical Stack
-* **Core:** Java 25, Spring Boot 3, Microservices (AKS/Docker).
+* **Core:** Java 25, Spring Boot 4, Kotlin, Golang, Microservices (AKS/Docker).
 * **AI & Automation:** Python, LangGraph, Multi-Agent Systems.
 * **Frontend:** React, Angular, Astro, TypeScript.
 * **Modern Workflow:** AI-Augmented Engineering via Claude Code.
@@ -31,7 +31,7 @@ Engineer specializing in high-stakes enterprise systems across **FinTech**, **Ma
 ---
 
 ### Key Architectures
-* **Multi-Agent AI Ecosystem:** Architected a 9-agent workflow (Python/LangGraph), compressing 3-week strategic processes into <24 hours.
+* **Multi-Agent AI Ecosystem:** Architected a 9-agent workflow with 25 sub-agents (Python/LangGraph), compressing 3-week strategic processes into <24 hours.
 * **Multi-tenant SaaS:** High-concurrency POS system built on Java 25 and Spring Boot.
 * **Core Banking Systems:** Technical Lead for major commercial banking platforms, managing system migrations and production-critical reliability.
 

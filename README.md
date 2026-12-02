@@ -21,7 +21,7 @@ Engineer specializing in high-stakes enterprise systems across **FinTech**, **Ma
 
 ### Technical Stack
 * **Core:** Java 25, Spring Boot 4, Kotlin, Golang, Microservices (AKS/Docker).
-* **AI & Automation:** Python, LangGraph, Multi-Agent Systems.
+* **AI & Automation:** Python, Rust, LangGraph, Multi-Agent Systems.
 * **Frontend:** React, Angular, Astro, TypeScript.
 * **Modern Workflow:** AI-Augmented Engineering via Claude Code.
 
